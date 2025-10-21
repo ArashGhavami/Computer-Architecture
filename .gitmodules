@@ -1,0 +1,15 @@
+[submodule "ComputerArchitecture_Divider"]
+	path = ComputerArchitecture_Divider
+	url = https://github.com/ArashGhavami/ComputerArchitecture_Divider.git
+[submodule "ComputerArchitecture_ALU"]
+	path = ComputerArchitecture_ALU
+	url = https://github.com/ArashGhavami/ComputerArchitecture_ALU.git
+[submodule "ComputerArchitecture_SingleCycleMips"]
+	path = ComputerArchitecture_SingleCycleMips
+	url = https://github.com/ArashGhavami/ComputerArchitecture_SingleCycleMips.git
+[submodule "ComputerArchitecture_MultiCycleMips"]
+	path = ComputerArchitecture_MultiCycleMips
+	url = https://github.com/ArashGhavami/ComputerArchitecture_MultiCycleMips.git
+[submodule "ComputerArchitecture_Pipeline"]
+	path = ComputerArchitecture_Pipeline
+	url = https://github.com/ArashGhavami/ComputerArchitecture_Pipeline.git
